@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nidhal Boughanmi – Backend Engineer: Java, Spring Boot, Kafka, Microservices, DevOps." />
+  <meta name="author" content="Nidhal Boughanmi" />
+  <title>Nidhal Boughanmi – Backend Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo"><span class="logo-text">NB</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"      data-i18n="nav_about">About</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+        <li><a href="#projects"   data-i18n="nav_projects">Projects</a></li>
+        <li><a href="#skills"     data-i18n="nav_skills">Skills</a></li>
+        <li><a href="#education"  data-i18n="nav_education">Education</a></li>
+        <li><a href="#contact"    data-i18n="nav_contact">Contact</a></li>
+        <li><a href="#languages"  data-i18n="nav_languages">Languages</a></li>
+      </ul>
+      <div class="lang-switcher" id="lang-switcher">
+        <button class="lang-btn active" data-lang="en" id="btn-en">🇬🇧 EN</button>
+        <button class="lang-btn" data-lang="fr" id="btn-fr">🇫🇷 FR</button>
+        <button class="lang-btn" data-lang="ar" id="btn-ar">🇦🇪 ع</button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-particles" aria-hidden="true">
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+      <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-photo-wrapper">
+        <!-- PHOTO: Place photonidhal.jpg in the same folder. Change src if filename differs. -->
+        <img src="photonidhal.png" alt="Nidhal Boughanmi" class="hero-photo" id="hero-photo"
+             onerror="this.style.display='none';document.getElementById('photo-fallback').style.display='flex';" />
+        <div class="photo-fallback" id="photo-fallback"><span>NB</span></div>
+        <div class="photo-ring"></div>
+      </div>
+      <div class="hero-text">
+        <div class="hero-badge" data-i18n="hero_badge">Available for Opportunities</div>
+        <h1 class="hero-name">Nidhal Boughanmi</h1>
+        <p class="hero-title" data-i18n="hero_title">Full-Stack Software Engineer | Spring Boot · ReactJS · Microservices · DevOps</p>
+        <p class="hero-location"><i class="fa-solid fa-location-dot"></i> Tunis, Tunisia</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary" data-i18n="hero_cta_contact">Get In Touch</a>
+          <a href="#projects" class="btn btn-secondary" data-i18n="hero_cta_projects">View Projects</a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:nidhal.boughanmi2@gmail.com" class="social-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://linkedin.com/in/nidhal-boughanmi-a5677b21a" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/nidhal-boughanmi" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="tel:+21626593757" class="social-link" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <a href="#about" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="about_tag">Who I Am</span>
+        <h2 class="section-title" data-i18n="about_title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-summary" data-i18n="about_summary">Backend engineer with 1+ year of professional experience building event-driven microservices using Java, Spring Boot, and Apache Kafka. Delivered production systems that cut manual processing by 40% through AI automation. Comfortable with domain-driven design, TDD, CI/CD pipelines, and Agile workflows. Data-curious, growth-oriented mindset.</p>
+          <div class="about-stats">
+            <div class="stat-card"><span class="stat-num">1+</span><span class="stat-label" data-i18n="stat_years">Years Exp.</span></div>
+            <div class="stat-card"><span class="stat-num">4</span><span class="stat-label" data-i18n="stat_projects">Projects</span></div>
+            <div class="stat-card"><span class="stat-num">40%</span><span class="stat-label" data-i18n="stat_reduction">Processing Cut</span></div>
+            <div class="stat-card"><span class="stat-num">3</span><span class="stat-label" data-i18n="stat_langs">Languages</span></div>
+          </div>
+        </div>
+        <div class="about-info-cards">
+          <div class="info-card"><i class="fa-solid fa-envelope"></i><div><span class="info-label" data-i18n="contact_email_label">Email</span><a href="mailto:nidhal.boughanmi2@gmail.com">nidhal.boughanmi2@gmail.com</a></div></div>
+          <div class="info-card"><i class="fa-solid fa-phone"></i><div><span class="info-label" data-i18n="contact_phone_label">Phone</span><a href="tel:+21626593757">+216 26 593 757</a></div></div>
+          <div class="info-card"><i class="fa-brands fa-linkedin-in"></i><div><span class="info-label">LinkedIn</span><a href="https://linkedin.com/in/nidhal-boughanmi-a5677b21a" target="_blank" rel="noopener">nidhal-boughanmi</a></div></div>
+          <div class="info-card"><i class="fa-brands fa-github"></i><div><span class="info-label">GitHub</span><a href="https://github.com/nidhal-boughanmi" target="_blank" rel="noopener">nidhal-boughanmi</a></div></div>
+          <div class="info-card"><i class="fa-solid fa-location-dot"></i><div><span class="info-label" data-i18n="contact_location_label">Location</span><span data-i18n="contact_location_val">Tunis, Tunisia</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="exp_tag">Career Path</span>
+        <h2 class="section-title" data-i18n="exp_title">Professional Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-role"><h3 data-i18n="exp1_role">Software Engineer Intern (PFE)</h3><span class="timeline-company">AGIL</span></div>
+              <span class="timeline-period"><i class="fa-regular fa-calendar"></i> 03/2024 – 03/2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp1_b1">Migrated monolithic logistics system to MERN microservices</li>
+              <li data-i18n="exp1_b2">Built Computer Vision AI module: –40% manual processing, –2 days resolution</li>
+              <li data-i18n="exp1_b3">CI/CD with Jenkins &amp; GitHub Actions</li>
+              <li data-i18n="exp1_b4">Deployed on Kubernetes (Minikube) with Prometheus/Grafana</li>
+              <li data-i18n="exp1_b5">Integrated Apache Kafka for event-driven communication</li>
+            </ul>
+            <div class="timeline-tags"><span>Java</span><span>Kafka</span><span>Kubernetes</span><span>CI/CD</span><span>AI/CV</span></div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-role"><h3 data-i18n="exp2_role">Software Engineer Intern</h3><span class="timeline-company">ESPRIT</span></div>
+              <span class="timeline-period"><i class="fa-regular fa-calendar"></i> 06/2023 – 09/2023</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp2_b1">Built a secure employability platform with Spring Boot &amp; React</li>
+              <li data-i18n="exp2_b2">Implemented RBAC, JWT authentication, and TDD</li>
+            </ul>
+            <div class="timeline-tags"><span>Spring Boot</span><span>React</span><span>JWT</span><span>TDD</span></div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-role"><h3 data-i18n="exp3_role">Software Engineer Intern</h3><span class="timeline-company">STEG</span></div>
+              <span class="timeline-period"><i class="fa-regular fa-calendar"></i> 08/2022 – 09/2022</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp3_b1">HR workflow automation (Spring + Angular) with audit trails</li>
+            </ul>
+            <div class="timeline-tags"><span>Spring</span><span>Angular</span><span>HR Automation</span></div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-role"><h3 data-i18n="exp4_role">Network Supervision Intern</h3><span class="timeline-company">NEXT STEP IT</span></div>
+              <span class="timeline-period"><i class="fa-regular fa-calendar"></i> 02/2020 – 09/2020</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp4_b1">Linux-based network monitoring tool</li>
+            </ul>
+            <div class="timeline-tags"><span>Linux</span><span>Networking</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="proj_tag">What I Built</span>
+        <h2 class="section-title" data-i18n="proj_title">Technical Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-hospital"></i></div>
+          <div class="project-meta"><span class="project-period">12/2025 – 02/2026</span><span class="project-type" data-i18n="proj_freelance">Freelance</span></div>
+          <h3 class="project-title" data-i18n="proj1_title">Medical Appointment Booking System</h3>
+          <p class="project-desc" data-i18n="proj1_desc">Full-stack MERN app with intelligent conflict-detection algorithm for appointment scheduling.</p>
+          <div class="project-tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <div class="project-meta"><span class="project-period">11/2025 – 12/2025</span><span class="project-type" data-i18n="proj_freelance">Freelance</span></div>
+          <h3 class="project-title" data-i18n="proj2_title">DevSkillTracker</h3>
+          <p class="project-desc" data-i18n="proj2_desc">Analytics dashboard identifying developer skill gaps and tracking proficiency growth.</p>
+          <div class="project-tags"><span>Analytics</span><span>Dashboard</span><span>React</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-play"></i></div>
+          <div class="project-meta"><span class="project-period">09/2023 – 11/2023</span><span class="project-type" data-i18n="proj_academic">Academic</span></div>
+          <h3 class="project-title" data-i18n="proj3_title">Play Stream – Distributed Streaming Platform</h3>
+          <p class="project-desc" data-i18n="proj3_desc">Microservices streaming platform with Keycloak, OAuth2, and Docker containerization.</p>
+          <div class="project-tags"><span>Microservices</span><span>Keycloak</span><span>OAuth2</span><span>Docker</span></div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-gears"></i></div>
+          <div class="project-meta"><span class="project-period">09/2023 – 11/2023</span><span class="project-type" data-i18n="proj_academic">Academic</span></div>
+          <h3 class="project-title" data-i18n="proj4_title">DevOps Industrialization Pipeline</h3>
+          <p class="project-desc" data-i18n="proj4_desc">End-to-end CI/CD with SonarQube code quality, Prometheus metrics, and Grafana dashboards.</p>
+          <div class="project-tags"><span>CI/CD</span><span>SonarQube</span><span>Prometheus</span><span>Grafana</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="skills_tag">Tech Stack</span>
+        <h2 class="section-title" data-i18n="skills_title">Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-solid fa-server"></i><h3 data-i18n="skills_backend">Backend &amp; Architecture</h3></div>
+          <div class="skill-badges"><span>Java</span><span>Spring Boot</span><span>Node.js</span><span>Microservices</span><span>REST APIs</span><span>Computer Vision</span></div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-solid fa-bolt"></i><h3 data-i18n="skills_event">Event-Driven &amp; AI</h3></div>
+          <div class="skill-badges"><span>Apache Kafka</span><span>Event-Driven Architecture</span></div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-brands fa-docker"></i><h3 data-i18n="skills_devops">DevOps &amp; Infrastructure</h3></div>
+          <div class="skill-badges"><span>Docker</span><span>Jenkins</span><span>Nexus</span><span>Kubernetes</span><span>GitHub Actions</span></div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-solid fa-desktop"></i><h3 data-i18n="skills_frontend">Frontend</h3></div>
+          <div class="skill-badges"><span>React</span><span>Next.js</span><span>Angular</span></div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-solid fa-shield-halved"></i><h3 data-i18n="skills_security">Security &amp; Quality</h3></div>
+          <div class="skill-badges"><span>OAuth2</span><span>JWT</span><span>RBAC</span><span>SonarQube</span><span>Clean Code</span></div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-solid fa-database"></i><h3 data-i18n="skills_db">Databases</h3></div>
+          <div class="skill-badges"><span>MongoDB</span><span>MySQL</span><span>Oracle</span></div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-solid fa-chart-bar"></i><h3 data-i18n="skills_obs">Observability</h3></div>
+          <div class="skill-badges"><span>Prometheus</span><span>Grafana</span></div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-header"><i class="fa-solid fa-users"></i><h3 data-i18n="skills_practices">Methodologies</h3></div>
+          <div class="skill-badges"><span>Scrum</span><span>Agile</span><span>TDD</span><span>Clean Code</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="edu_tag">Academic Background</span>
+        <h2 class="section-title" data-i18n="edu_title">Education</h2>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-body">
+            <h3 data-i18n="edu1_degree">Engineering Degree in Computer Science</h3>
+            <span class="edu-school">ESPRIT – Private Higher School of Engineering and Technology</span>
+            <span class="edu-period"><i class="fa-regular fa-calendar"></i> 09/2021 – 06/2025</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-certificate"></i></div>
+          <div class="edu-body">
+            <h3 data-i18n="edu2_degree">Software Development Certificate</h3>
+            <span class="edu-school" data-i18n="edu2_school">elife Center</span>
+            <span class="edu-period"><i class="fa-regular fa-calendar"></i> 01/2021 – 09/2021</span>
+          </div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <div class="edu-body">
+            <h3 data-i18n="edu3_degree">Applied Licence – Networks &amp; Services</h3>
+            <span class="edu-school">ISET Béja – Higher Institute of Technological Studies</span>
+            <span class="edu-period"><i class="fa-regular fa-calendar"></i> 09/2017 – 09/2020</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES & INTERESTS -->
+  <section class="section" id="languages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="lang_tag">Languages</span>
+        <h2 class="section-title" data-i18n="lang_title">Spoken Languages</h2>
+      </div>
+      <div class="lang-interests-grid">
+        <div class="lang-card"><div class="lang-flag">🇦🇪</div><div class="lang-info"><span class="lang-name" data-i18n="lang_ar">Arabic</span><span class="lang-level" data-i18n="lang_native">Native</span></div><div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div></div>
+        <div class="lang-card"><div class="lang-flag">🇫🇷</div><div class="lang-info"><span class="lang-name" data-i18n="lang_fr">French</span><span class="lang-level" data-i18n="lang_fluent">Fluent</span></div><div class="lang-bar"><div class="lang-fill" style="width:90%"></div></div></div>
+        <div class="lang-card"><div class="lang-flag">🇬🇧</div><div class="lang-info"><span class="lang-name" data-i18n="lang_en">English</span><span class="lang-level" data-i18n="lang_professional">Professional</span></div><div class="lang-bar"><div class="lang-fill" style="width:80%"></div></div></div>
+      </div>
+      <div class="section-header" style="margin-top:56px">
+        <span class="section-tag" data-i18n="interests_tag">Beyond Code</span>
+        <h2 class="section-title" data-i18n="interests_title">Interests</h2>
+      </div>
+      <div class="interests-grid">
+        <div class="interest-card"><i class="fa-brands fa-youtube"></i><span data-i18n="int1">AI Content Creation (YouTube)</span></div>
+        <div class="interest-card"><i class="fa-solid fa-futbol"></i><span data-i18n="int2">Football</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="contact_tag">Let's Connect</span>
+        <h2 class="section-title" data-i18n="contact_title">Get In Touch</h2>
+        <p class="section-subtitle" data-i18n="contact_subtitle">Open to new opportunities, collaborations, or just a technical chat.</p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:nidhal.boughanmi2@gmail.com" class="contact-card" id="contact-email">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="contact-info"><span class="contact-type" data-i18n="contact_email_label">Email</span><span class="contact-value">nidhal.boughanmi2@gmail.com</span></div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+        <a href="tel:+21626593757" class="contact-card" id="contact-phone">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="contact-info"><span class="contact-type" data-i18n="contact_phone_label">Phone</span><span class="contact-value">+216 26 593 757</span></div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+        <a href="https://linkedin.com/in/nidhal-boughanmi-a5677b21a" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+          <div class="contact-icon linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div class="contact-info"><span class="contact-type">LinkedIn</span><span class="contact-value">nidhal-boughanmi</span></div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+        <a href="https://github.com/nidhal-boughanmi" target="_blank" rel="noopener" class="contact-card" id="contact-github">
+          <div class="contact-icon github"><i class="fa-brands fa-github"></i></div>
+          <div class="contact-info"><span class="contact-type">GitHub</span><span class="contact-value">nidhal-boughanmi</span></div>
+          <i class="fa-solid fa-arrow-right contact-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" data-i18n="footer_copy">© 2026 Nidhal Boughanmi. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="mailto:nidhal.boughanmi2@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/nidhal-boughanmi-a5677b21a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/nidhal-boughanmi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
